@@ -9,11 +9,12 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/styles.css">
+</head>
 
-<body class="">
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-smooth-scroll="true" tabindex="0">
     <header class="fixed-top">
         <nav class="navbar sm:navbar-expand bg-white">
-            <div class="container-fluid py-1">
+            <div class="container-fluid py-1 navbar-container">
                 <a class="navbar-brand fg-black fs-xl" href="#">EliteHomes</a>
                 <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
                     data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
@@ -28,22 +29,184 @@
                     <div class="drawer-body sm:justify-content-end">
                         <ul class="navbar-nav">
                             <li class="nav-item">
-                                <a class="nav-link activ" aria-current="page" href="#">Home</a>
+                                <a class="nav-link active" aria-current="page" href="#home">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Properties</a>
+                                <button type="button" class="nav-link" data-bs-toggle="menu"
+                                    data-bs-auto-close="outside" aria-expanded="false">
+                                    Properties
+                                </button>
+                                <div class="menu mega-menu">
+                                    <div class="container">
+                                        <div class="row gy-10">
+                                            <div class="col-12 lg:col-3">
+                                                <h3 class="fs-lg fw-bold mb-8">Featured Properties</h3>
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <div class="rounded-5">
+                                                        <img src="images/luxury-villa.jpeg" class="menu-img rounded-5"
+                                                            alt="">
+                                                    </div>
+                                                    <div class="container">
+                                                        <h5 class="fw-medium fs-sm">Luxury Villa</h5>
+                                                        <span class="fg-2 fs-xs">$2.5M • 5 beds • 4 baths</span>
+                                                    </div>
+                                                </div>
+                                                <div class="d-flex align-items-center gap-2 mt-7">
+                                                    <div class="rounded-5">
+                                                        <img src="images/modern-apartment.jpeg"
+                                                            class="menu-img rounded-5" alt="">
+                                                    </div>
+                                                    <div class="container">
+                                                        <h5 class="fw-medium fs-sm">Luxury Villa</h5>
+                                                        <span class="fg-2 fs-xs">$2.5M • 5 beds • 4 baths</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 lg:col-3">
+                                                <h3 class="fs-lg fw-bold mb-8">Property Types</h3>
+
+                                                <div class="d-flex align-items-center gap-5 mb-4">
+                                                    <i class="bi bi-house-fill text-secondary text-center fg-secondary"
+                                                        style="width: 1.25rem;"></i>
+                                                    <a href="#"
+                                                        class="text-decoration-none hover-purp text-secondary fg-secondary">Single
+                                                        Family Homes</a>
+                                                </div>
+
+                                                <div class="d-flex align-items-center gap-5 mb-4">
+                                                    <i class="bi bi-building-fill text-secondary fg-secondary text-center"
+                                                        style="width: 1.25rem;"></i>
+                                                    <a href="#"
+                                                        class="text-decoration-none hover-purp text-secondary fg-secondary">Apartments</a>
+                                                </div>
+
+                                                <div class="d-flex align-items-center gap-5 mb-4">
+                                                    <i class="bi bi-buildings-fill text-secondary fg-secondary text-center"
+                                                        style="width: 1.25rem;"></i>
+                                                    <a href="#"
+                                                        class="text-decoration-none hover-purp text-secondary fg-secondary">Condominiums</a>
+                                                </div>
+
+                                                <div class="d-flex align-items-center gap-5 mb-4">
+                                                    <i class="bi bi-shop text-secondary fg-secondary text-center"
+                                                        style="width: 1.25rem;"></i>
+                                                    <a href="#"
+                                                        class="text-decoration-none hover-purp text-secondary fg-secondary">Commercial</a>
+                                                </div>
+
+                                                <div class="d-flex align-items-center gap-5">
+                                                    <i class="bi bi-tree-fill text-secondary fg-secondary text-center"
+                                                        style="width: 1.25rem;"></i>
+                                                    <a href="#"
+                                                        class="text-decoration-none hover-purp text-secondary fg-secondary">Land
+                                                        &amp;
+                                                        Lots</a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 lg:col-3">
+                                                <h3 class="fs-lg fw-bold mb-8">Popular Locations</h3>
+                                                <div class="d-flex flex-column gap-5">
+                                                    <a href=""
+                                                        class="popular-loc position-relative d-block rounded-4 text-decoration-none fg-white overflow-hidden">
+                                                        <img class="w-100 h-100 object-fit-cover"
+                                                            src="images/new-york.jpeg" alt="">
+                                                        <div
+                                                            class="location-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center px-5">
+                                                            <span class="fw-bold">New York</span>
+                                                            <span class="fg-white opacity-75 fs-sm">2,145
+                                                                Properties</span>
+                                                        </div>
+                                                    </a>
+                                                    <a href=""
+                                                        class="popular-loc position-relative d-block rounded-4 text-decoration-none fg-white overflow-hidden">
+                                                        <img class="w-100 h-100 object-fit-cover"
+                                                            src="images/los-angeles.jpeg" alt="">
+                                                        <div
+                                                            class="location-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center px-5">
+                                                            <span class="fw-bold">Los Angeles</span>
+                                                            <span class="fg-white opacity-75 fs-sm">1,800
+                                                                Properties</span>
+                                                        </div>
+                                                    </a>
+                                                    <a href=""
+                                                        class="popular-loc miami position-relative d-block rounded-4 text-decoration-none fg-white overflow-hidden">
+                                                        <img class="w-100 h-100 object-fit-cover"
+                                                            src="images/miami.jpeg" alt="miami">
+                                                        <div
+                                                            class="location-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center px-5">
+                                                            <span class="fw-bold">Miami</span>
+                                                            <span class="fg-white opacity-75 fs-sm">1,900
+                                                                Properties</span>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 lg:col-3">
+                                                <h3 class="fs-lg fw-bold mb-8">Resources</h3>
+                                                <div class="my-2 res-card res-purple position-relative overflow-hidden border border-1 rounded-5 border-light p-5">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div
+                                                            class="icon-cont rounded-circle bg-lgt-purple d-flex justify-content-center align-items-center">
+                                                            <i class="bi bi-book-fill fg-purple fs-lg"></i>
+                                                        </div>
+                                                        <span class="fw-bold text-body">Buying Guide</span>
+                                                    </div>
+                                                    <p class="fg-2 fs-sm mb-3 mt-2">
+                                                        Essential tips and strategies for first-time homebuyers
+                                                    </p>
+                                                    <a href="#"
+                                                        class="stretched-link text-decoration-none fg-purple fs-sm fw-medium d-inline-flex align-items-center gap-2">
+                                                        Learn More <i class="bi bi-arrow-right"></i>
+                                                    </a>
+                                                </div>
+                                                <div class="my-2 res-card res-purple position-relative overflow-hidden border border-1 rounded-5 border-light p-5">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div
+                                                            class="icon-cont rounded-circle bg-lgt-purple d-flex justify-content-center align-items-center">
+                                                            <i class="bi bi-book-fill fg-purple fs-lg"></i>
+                                                        </div>
+                                                        <span class="fw-bold text-body">Buying Guide</span>
+                                                    </div>
+                                                    <p class="fg-2 fs-sm mb-3 mt-2">
+                                                        Essential tips and strategies for first-time homebuyers
+                                                    </p>
+                                                    <a href="#"
+                                                        class="stretched-link text-decoration-none fg-purple fs-sm fw-medium d-inline-flex align-items-center gap-2">
+                                                        Learn More <i class="bi bi-arrow-right"></i>
+                                                    </a>
+                                                </div>
+                                                <div class="res-card res-purple position-relative overflow-hidden border border-1 rounded-5 border-light p-5">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div
+                                                            class="icon-cont rounded-circle bg-lgt-purple d-flex justify-content-center align-items-center">
+                                                            <i class="bi bi-book-fill fg-purple fs-lg"></i>
+                                                        </div>
+                                                        <span class="fw-bold text-body">Buying Guide</span>
+                                                    </div>
+                                                    <p class="fg-2 fs-sm mb-3 mt-2">
+                                                        Essential tips and strategies for first-time homebuyers
+                                                    </p>
+                                                    <a href="#"
+                                                        class="stretched-link text-decoration-none fg-purple fs-sm fw-medium d-inline-flex align-items-center gap-2">
+                                                        Learn More <i class="bi bi-arrow-right"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Services</a>
+                                <a class="nav-link" href="#services">Services</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Testimonials</a>
+                                <a class="nav-link" href="#testmonials">Testimonials</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">FAQ</a>
+                                <a class="nav-link" href="#faq">FAQ</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Contact</a>
+                                <a class="nav-link" href="#contact">Contact</a>
                             </li>
 
                         </ul>
@@ -53,105 +216,98 @@
         </nav>
     </header>
     <main>
-        <section class="hero vh-100 ">
-            <div class="h-100">
-                <div class="container h-100 d-flex flex-column align-items-center max-width-md px-10 pt-10 gap-5">
-                    <h1 class="fg-white fw-bold fs-5xl text-center">Find Your Dream Home</h1>
-                    <p class="fg-white fs-lg text-center ">Discover exceptional properties in prime locations. From
-                        modern condos to luxury estates, we help you find the perfect place to call home.</p>
-                    <div class="hero-form d-flex flex-column">
-                        <div class="container d-flex sm:flex-colunmn lg:flex-row"></div>
-                        <div class="container d-flex"></div>
-                        <div class="container d-flex"></div>
+        <section id="home" class="hero min-vh-100 d-flex align-items-center pb-10">
+            <div class="container d-flex flex-column align-items-center max-width-md px-10 pt-10 gap-5">
+                <h1 class="fg-white fw-bold fs-5xl text-center">Find Your Dream Home</h1>
+                <p class="fg-white fs-lg text-center ">Discover exceptional properties in prime locations. From
+                    modern condos to luxury estates, we help you find the perfect place to call home.</p>
+                <div class=" bg-white px-10 py-10 rounded-4 w-100">
+                    <form class="row text-center gx-5 gy-5">
+                        <div class="md:col-6">
+                            <label for="location" class="form-label">Location</label>
+                            <div class="form-control form-adorn">
+                                <span class="form-adorn-icon fg-3" aria-hidden="true">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </span>
+                                <input type="text" class="form-ghost" id="location" name="location"
+                                    placeholder="Enter a city or address">
+                            </div>
+                        </div>
+                        <div class="md:col-3">
+                            <label for="propertyType" class="form-label">All Types</label>
+                            <select class="form-control" id="propertyType" name="propertyType">
+                                <option selected>All Types</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="condo">Condo</option>
+                                <option value="townhouse">Town House</option>
+                            </select>
+                        </div>
+                        <div class="md:col-3">
+                            <label for="priceRange" class="form-label">Price Range</label>
+                            <select class="form-control" id="priceRange" name="priceRange">
+                                <option selected>Any Price</option>
+                                <option value="0-500k">$0 - $500K</option>
+                                <option value="500k-1m">$500K - $1M</option>
+                                <option value="1m-2m">$1M - $2M</option>
+                                <option value="2m+">$2M+</option>
+                            </select>
+                        </div>
+                        <div class="md:col-3">
+                            <label for="bedroomsNum" class="form-label">Bedrooms</label>
+                            <select class="form-control" id="bedroomsNum" name="bedrooms">
+                                <option selected>Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                                <option value="5">5+</option>
+                            </select>
+                        </div>
+                        <div class="md:col-3">
+                            <label for="bathroomsNum" class="form-label">Bathrooms</label>
+                            <select class="form-control" id="bathroomsNum" name="bathrooms">
+                                <option selected>Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="3">4+</option>
+                            </select>
+                        </div>
+                        <div class="md:col-3">
+                            <label for="minSqft" class="form-label">Min Sq Ft</label>
+                            <input type="number" class="form-control" id="minSqft" name="minSqft" min="0" step="1"
+                                value="" placeholder="1,000">
+                        </div>
+                        <div class="md:col-3">
+                            <label for="maxSqft" class="form-label">Max Sq Ft</label>
+                            <input type="number" class="form-control" id="maxSqft" name="maxSqft" min="0" step="1"
+                                value="" placeholder="5,000">
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn-solid theme-primary w-100 bg-purple fw-bold py-5">
+                                <i class="bi bi-search"></i> Search Properties
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div
+                    class="hero-stats row w-100 d-flex justify-content-around text-center align-items-center flex-grow-1 gy-4">
+                    <div class="col-6 xl:col-3 d-flex flex-column">
+                        <span class="fg-white fw-bold fs-xl">15,000+</span>
+                        <span class="fs-md fg-white">Active Listings</span>
                     </div>
-                    <div class="container bg-white max-width-md px-10 py-10 rounded-4 ">
-                        <form class="row text-center gx-5 gy-5">
-                            <div class="md:col-6">
-                                <label for="location" class="form-label">Location</label>
-                                <label class="form-control form-adorn">
-                                    <div class="form-adorn-icon fg-3" aria-hidden="true">
-                                        <i class="bi bi-geo-alt-fill"></i>
-                                    </div>
-                                    <input type="text" class="form-ghost" id="location"
-                                        placeholder="Enter a city or address">
-                                </label>
-                            </div>
-                            <div class="md:col-3">
-                                <label for="fieldSelect" class="form-label">All Types</label>
-                                <select class="form-control" id="fieldSelect">
-                                    <option selected>All Types</option>
-                                    <option selected>House</option>
-                                    <option value="1">Apartment</option>
-                                    <option value="2">Condo</option>
-                                    <option value="3">Town House</option>
-                                </select>
-                            </div>
-                            <div class="md:col-3">
-                                <label for="fieldSelect" class="form-label">Price Range</label>
-                                <select class="form-control" id="priceRange">
-                                    <option selected>Any Price</option>
-                                    <option selected>$0 - $500K</option>
-                                    <option value="1">$500K - $1M</option>
-                                    <option value="2">$1M - $2M</option>
-                                    <option value="3">$2M+</option>
-                                </select>
-                            </div>
-                            <div class="md:col-3">
-                                <label for="fieldSelect" class="form-label">Bedrooms</label>
-                                <select class="form-control" id="bedroomsNum">
-                                    <option selected>Any</option>
-                                    <option value="1">1+</option>
-                                    <option value="2">2+</option>
-                                    <option value="3">3+</option>
-                                    <option value="3">4+</option>
-                                    <option value="3">5+</option>
-                                </select>
-                            </div>
-                            <div class="md:col-3">
-                                <label for="fieldSelect" class="form-label">Bathrooms</label>
-                                <select class="form-control" id="bathroomsNum">
-                                    <option selected>Any</option>
-                                    <option value="1">1+</option>
-                                    <option value="2">2+</option>
-                                    <option value="3">3+</option>
-                                    <option value="3">4+</option>
-                                </select>
-                            </div>
-                            <div class="md:col-3">
-                                <label for="minSqft" class="form-label">Min Sq Ft</label>
-                                <input type="number" class="form-control" id="minSqft" name="minSqft" min="0" step="1"
-                                    value="" placeholder="1,000">
-                            </div>
-                            <div class="md:col-3">
-                                <label for="maxSqft" class="form-label">Max Sq Ft</label>
-                                <input type="number" class="form-control" id="maxSqft" name="minSqft" min="0" step="1"
-                                    value="" placeholder="5,000">
-                            </div>
-                            <div class="col-12">
-                                <button type="submit" class="btn-solid theme-primary w-100 bg-purple fw-bold py-5">
-                                    <i class="bi bi-search"></i> Search Properties
-                                </button>
-                            </div>
-                        </form>
+                    <div class="col-6 xl:col-3 d-flex flex-column">
+                        <span class="fg-white fw-bold fs-xl">98%</span>
+                        <span class="fs-md fg-white">Client Satisfaction</span>
                     </div>
-                    <div
-                        class="hero-stats row container justify-content-around text-center align-content-center flex-grow-1">
-                        <div class="col-6 xl:col-3 d-flex flex-column">
-                            <span class="fg-white fw-bold fs-xl">15,000+</span>
-                            <span class="fs-md fg-white">Active Listings</span>
-                        </div>
-                        <div class="col-6 xl:col-3 d-flex flex-column">
-                            <span class="fg-white fw-bold fs-xl">98%</span>
-                            <span class="fs-md fg-white">Client Satisfaction</span>
-                        </div>
-                        <div class="col-6 xl:col-3 d-flex flex-column">
-                            <span class="fg-white fw-bold fs-xl">500+</span>
-                            <span class="fs-md fg-white">Expert Agents</span>
-                        </div>
-                        <div class="col-6 xl:col-3 d-flex flex-column">
-                            <span class="fg-white fw-bold fs-xl">25</span>
-                            <span class="fs-md fg-white">Years Experience</span>
-                        </div>
+                    <div class="col-6 xl:col-3 d-flex flex-column">
+                        <span class="fg-white fw-bold fs-xl">500+</span>
+                        <span class="fs-md fg-white">Expert Agents</span>
+                    </div>
+                    <div class="col-6 xl:col-3 d-flex flex-column">
+                        <span class="fg-white fw-bold fs-xl">25</span>
+                        <span class="fs-md fg-white">Years Experience</span>
                     </div>
                 </div>
             </div>
@@ -310,7 +466,7 @@
         </section>
 
         <!-- Services section -->
-        <section class="py-10 px-5">
+        <section id="services" class="py-10 px-5">
             <div class="container d-flex flex-column py-5 bg-white max-width-9">
                 <div class="deco-stripes d-flex justify-content-center align-items-center gap-5">
                     <span class="span-title">What We Offer</span>
@@ -631,7 +787,7 @@
             </div>
         </section>
         <!-- Reviews section -->
-        <section class="bg-dark-purple px-10">
+        <section id="testimonials" class="bg-dark-purple px-10">
             <div class="container d-flex flex-column py-5 ">
                 <div class="deco-stripes2 d-flex justify-content-center align-items-center gap-5">
                     <span class="span-title">Client Stories</span>
@@ -728,7 +884,7 @@
         </section>
 
         <!-- Help Center -->
-        <section class="py-10 bg-lgt-grey">
+        <section id="faq" class="py-10 bg-lgt-grey">
             <div class="container d-flex flex-column py-5">
                 <div class="deco-stripes d-flex justify-content-center align-items-center gap-5">
                     <span class="span-title">PREMIUM COLLECTION</span>
@@ -770,6 +926,36 @@
                                 in your area.
                             </div>
                         </details>
+                        <details class="accordion-item" name="accordionExample" open>
+                            <summary class="accordion-header fw-bold">
+                                How do I know if I'm ready to buy a home?
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                    fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6" />
+                                </svg>
+                            </summary>
+                            <div class="accordion-body fg-2">
+                                You're ready to buy a home when you have stable income, a good credit score (typically
+                                620+), a down payment saved (usually 10-20% of the home price), and you plan to stay in
+                                the area for at least 3-5 years. Our team can help assess your financial readiness and
+                                connect you with mortgage pre-approval services.
+                            </div>
+                        </details>
+                        <details class="accordion-item" name="accordionExample" open>
+                            <summary class="accordion-header fw-bold">
+                                How do I know if I'm ready to buy a home?
+                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                    fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m2 5 6 6 6-6" />
+                                </svg>
+                            </summary>
+                            <div class="accordion-body fg-2">
+                                You're ready to buy a home when you have stable income, a good credit score (typically
+                                620+), a down payment saved (usually 10-20% of the home price), and you plan to stay in
+                                the area for at least 3-5 years. Our team can help assess your financial readiness and
+                                connect you with mortgage pre-approval services.
+                            </div>
+                        </details>
 
                     </div>
                 </div>
@@ -777,7 +963,7 @@
         </section>
 
         <!-- Contact Section -->
-        <section>
+        <section id="contact">
             <div class="container d-flex flex-column py-5 bg-white mt-10">
                 <div class="deco-stripes fg-white d-flex justify-content-center align-items-center gap-5">
                     <span class="bg-white span-title-bland">Contact Us</span>
@@ -980,7 +1166,8 @@
                                         <label for="checkLabel" class="fs-sm">Example new checkbox</label>
                                     </div>
                                     <div class="col-12">
-                                        <button type="submit" class="btn-solid theme-primary d-block w-100 bg-purple py-5 fw-bold d-flex justify-content-center align-items-center gap-4">
+                                        <button type="submit"
+                                            class="btn-solid theme-primary d-block w-100 bg-purple py-5 fw-bold d-flex justify-content-center align-items-center gap-4">
                                             <span>Send Message</span>
                                             <i class="bi bi-send-fill"></i>
                                         </button>
